@@ -13,4 +13,6 @@ Skill Claude untuk edit video drone cara editor profesional. Mula dengan skill `
 | `drone-export-delivery` | Eksport YouTube/Reels/TikTok, reframe 9:16, QC |
 | `muapi-drone-style-video` | Jana shot drone dengan AI (muapi / Veo 3.1, perlu `MUAPI_API_KEY`) |
 
+Skill `muapi-drone-style-video` (sumber: Skills Directory, anil-matcha): [![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/anil-matcha-drone-style-video/badge)](https://www.skillsdirectory.com/skills/anil-matcha-drone-style-video)
+
 Checklist: `.claude/templates/video/drone-edit-checklist.md`. Repo ini juga ada set skill penuh Pekaya (lihat `.claude/skills/INDEX.md`).
